@@ -576,37 +576,11 @@ let expModalState = {
 function getJobDocs(j) {
   const raw = j.docs || j.imgs || j.gallery;
   if (Array.isArray(raw) && raw.length) {
-    return raw.map((item, i) => {
-      if (typeof item === "string") {
-        return {
-          img: item,
-          title: `${tr(j.t)} — ${lang === "id" ? "Dokumentasi" : "Documentation"} #${i + 1}`,
-          sub: `${j.o} · ${tr(j.d)}`,
-          tag: (j.skills && j.skills[0]) || tr(j.type),
-        };
-      }
-      return {
-        img: item.img || "",
-        title:
-          tr(item.title) ||
-          `${tr(j.t)} — ${lang === "id" ? "Dokumentasi" : "Documentation"} #${i + 1}`,
-        sub: tr(item.sub) || `${j.o} · ${tr(j.d)}`,
-        tag: tr(item.tag) || (j.skills && j.skills[0]) || tr(j.type),
-      };
-    });
+    return raw
+      .map((item) => (typeof item === "string" ? item : item?.img || ""))
+      .filter(Boolean);
   }
-
-  const points = tr(j.l) || [];
-  const count = Math.max(4, Math.min(5, points.length || 4));
-  return Array.from({ length: count }, (_, i) => ({
-    img: "",
-    title:
-      lang === "id"
-        ? `Dokumentasi Kegiatan #${i + 1}`
-        : `Activity Documentation #${i + 1}`,
-    sub: points[i] || `${j.o} · ${tr(j.loc)}`,
-    tag: (j.skills && j.skills[i % j.skills.length]) || tr(j.type),
-  }));
+  return ["", "", "", ""];
 }
 
 function setupExpModal() {
@@ -643,12 +617,6 @@ function setupExpModal() {
       </div>
 
       <div class="exp-cap">
-        <h4 id="expCapTitle"></h4>
-        <p id="expCapSub"></p>
-        <div class="exp-cap-meta">
-          <span id="expCapTag"></span>
-          <em id="expCapOrg" style="font-style:normal"></em>
-        </div>
         <div class="exp-dots" id="expDots"></div>
         <div class="exp-hint" id="expHint"></div>
       </div>
@@ -731,13 +699,7 @@ function updateExpCoverflow() {
     el.style.transform = `translate(-50%, -50%) translateX(${tx}%) rotateY(${ry}deg) scale(${sc})`;
   });
 
-  const item = expModalState.items[cur];
-  const j = jobs[expModalState.jobIdx];
   $("#expCnt").textContent = `${cur + 1} / ${total}`;
-  $("#expCapTitle").textContent = item.title;
-  $("#expCapSub").textContent = item.sub;
-  $("#expCapTag").textContent = item.tag;
-  $("#expCapOrg").textContent = j ? j.o : "";
   $$("#expDots button").forEach((d, i) => d.classList.toggle("on", i === cur));
 }
 
@@ -770,9 +732,9 @@ function openExpModal(jobIdx) {
   const track = $("#expTrack");
   track.innerHTML = items
     .map(
-      (item, i) => `
+      (src, i) => `
       <div class="exp-slide" data-exp-slide="${i}">
-        ${fb(item.img, phDoc(j, i), item.title)}
+        ${fb(src, phDoc(j, i), `${tr(j.t)} #${i + 1}`)}
       </div>`,
     )
     .join("");
@@ -1088,7 +1050,7 @@ function route(first) {
     moveInd();
     drawFlow();
     fillH2();
-    onScroll();
+    onScroll(); 
   });
 }
 addEventListener("hashchange", () => route());

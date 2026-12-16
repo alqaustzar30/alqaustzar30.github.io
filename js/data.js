@@ -66,7 +66,7 @@ const eduImgs = ["assets/img/qaustzar.jpeg", "assets/img/polsri.png"];
 /*
   Pengalaman. Field yang berbentuk { id, en } otomatis mengikuti mode bahasa.
   now: true  -> tampil lencana "Sekarang / Present"
-  docs:      -> daftar dokumentasi untuk pop-up tombol "Views" (3D Coverflow Carousel)
+  docs:      -> daftar foto dokumentasi untuk pop-up tombol "Views" (3D Coverflow Carousel)
 */
 const jobs = [
   {
@@ -101,54 +101,10 @@ const jobs = [
     },
     skills: ["Full-Stack Developer", "Web Development", "IT Operations"],
     docs: [
-      {
-        img: "assets/img/exp-mhp-1.jpg",
-        title: {
-          id: "Pengembangan Sistem MHP AMANAH",
-          en: "MHP AMANAH System Development",
-        },
-        sub: {
-          id: "Implementasi antarmuka front-end dan back-end manajemen aset IT berbasis Laravel.",
-          en: "Front-end and back-end implementation of the Laravel-based IT asset management system.",
-        },
-        tag: "Full-Stack Developer",
-      },
-      {
-        img: "assets/img/exp-mhp-2.jpg",
-        title: {
-          id: "Perancangan Database SQL Server",
-          en: "SQL Server Database Architecture",
-        },
-        sub: {
-          id: "Pengelolaan struktur tabel aset, log peminjaman, dan riwayat pengembalian perangkat.",
-          en: "Managing asset schemas, loan transaction logs, and equipment return records.",
-        },
-        tag: "SQL Server",
-      },
-      {
-        img: "assets/img/exp-mhp-3.jpg",
-        title: {
-          id: "Deployment & Sosialisasi Pengguna",
-          en: "Production Deployment & User Onboarding",
-        },
-        sub: {
-          id: "Proses rilis sistem ke lingkungan kerja hingga digunakan aktif oleh karyawan.",
-          en: "System rollout to production and adoption by company employees.",
-        },
-        tag: "Web Development",
-      },
-      {
-        img: "assets/img/exp-mhp-4.jpg",
-        title: {
-          id: "Operasional TI & Pemeliharaan UPS",
-          en: "IT Operations & UPS Maintenance",
-        },
-        sub: {
-          id: "Dukungan infrastruktur jaringan kantor, server, dan sistem cadangan daya (UPS).",
-          en: "Supporting office network infrastructure, servers, and UPS power backup systems.",
-        },
-        tag: "IT Operations",
-      },
+      "assets/img/exp-mhp-1.jpg",
+      "assets/img/exp-mhp-2.jpg",
+      "assets/img/exp-mhp-3.jpg",
+      "assets/img/exp-mhp-4.jpg",
     ],
   },
   {
@@ -189,54 +145,8 @@ const jobs = [
     },
     skills: ["Data Entry", "Data Collection"],
     docs: [
-      {
-        img: "assets/img/exp-bps-1.jpg",
-        title: {
-          id: "Pencacahan Data via Aplikasi FASIH",
-          en: "Mobile Data Enumeration via FASIH",
-        },
-        sub: {
-          id: "Digitalisasi profil demografi dan usaha pada 350+ pre-list di Kabupaten Muara Enim.",
-          en: "Digitizing demographic and business profiles across 350+ pre-lists in Muara Enim.",
-        },
-        tag: "Data Collection",
-      },
-      {
-        img: "assets/img/exp-bps-2.jpg",
-        title: {
-          id: "Wawancara Rumah Tangga & Pelaku Usaha",
-          en: "Household & Business Owner Interviews",
-        },
-        sub: {
-          id: "Pendataan langsung di lapangan untuk menjaga akurasi dan tingkat respons responden.",
-          en: "On-site field interviews ensuring high response rates and data completeness.",
-        },
-        tag: "Field Survey",
-      },
-      {
-        img: "assets/img/exp-bps-3.jpg",
-        title: {
-          id: "Verifikasi & Validasi Data Lapangan",
-          en: "Field Data Verification & Validation",
-        },
-        sub: {
-          id: "Pemeriksaan silang konsistensi isian sebelum sinkronisasi ke server pusat BPS.",
-          en: "Cross-checking entry consistency prior to central BPS database synchronization.",
-        },
-        tag: "Data Entry",
-      },
-      {
-        img: "assets/img/exp-bps-4.jpg",
-        title: {
-          id: "Pencapaian Target 300+ Rekaman Data",
-          en: "300+ Records Target Completion",
-        },
-        sub: {
-          id: "Pengelolaan rute dan jadwal survei harian secara mandiri sesuai tenggat proyek.",
-          en: "Independent daily route and survey schedule management within project deadlines.",
-        },
-        tag: "Field Logistics",
-      },
+      "assets/img/about/bps/1.jpeg",
+      "assets/img/about/bps/2.jpeg",
     ],
   },
   {
@@ -269,54 +179,12 @@ const jobs = [
     },
     skills: ["Web Development", "Network Infrastructure"],
     docs: [
-      {
-        img: "assets/img/exp-ptba-1.jpg",
-        title: {
-          id: "Pengembangan Web IMS Data Center",
-          en: "Data Center IMS Web Development",
-        },
-        sub: {
-          id: "Pembangunan fitur pencatatan dan pemantauan pemeliharaan fasilitas data center & UPS.",
-          en: "Building web modules for logging and monitoring data center and UPS maintenance.",
-        },
-        tag: "Web Development",
-      },
-      {
-        img: "assets/img/exp-ptba-2.jpg",
-        title: {
-          id: "Implementasi di Departemen Operasi TI",
-          en: "Deployment at IT Operations Department",
-        },
-        sub: {
-          id: "Uji coba dan pendampingan penggunaan sistem oleh tim operasional TI.",
-          en: "System testing and operational handover with the IT Operations team.",
-        },
-        tag: "IT Operations",
-      },
-      {
-        img: "assets/img/exp-ptba-3.jpg",
-        title: {
-          id: "Crimping LAN & Terminasi Fiber Optik",
-          en: "LAN Crimping & Fiber Optic Termination",
-        },
-        sub: {
-          id: "Praktik langsung instalasi dan terminasi kabel jaringan untuk konektivitas perangkat.",
-          en: "Hands-on network cabling installation and fiber optic termination.",
-        },
-        tag: "Network Infrastructure",
-      },
-      {
-        img: "assets/img/exp-ptba-4.jpg",
-        title: {
-          id: "Observasi Infrastruktur Jaringan Perusahaan",
-          en: "Enterprise Network Infrastructure Mentoring",
-        },
-        sub: {
-          id: "Bimbingan teknis topologi jaringan dan perangkat server di PT Bukit Asam Tbk.",
-          en: "Technical mentoring on enterprise network topology and server facilities.",
-        },
-        tag: "Data Center",
-      },
+      "assets/img/about/ptba/0.jpg",
+      "assets/img/about/ptba/1.jpg",
+      "assets/img/about/ptba/2.jpg",
+      "assets/img/about/ptba/3.jpg",
+      "assets/img/about/ptba/4.jpg",
+      "assets/img/about/ptba/5.jpg",
     ],
   },
 ];
@@ -651,7 +519,7 @@ const certs = [
   {
     id: "",
     t: "1st Place - Provincial Short Video Competition",
-    by: "Provincial Level Competition",
+    by: "UKM Kharisma Polsri",
     cat: "Non-IT",
     tags: ["Videography", "Storytelling"],
     date: "Provincial",
@@ -675,7 +543,7 @@ const certs = [
   {
     id: "",
     t: "3rd Runner-Up (Harapan 3) - Reading Ambassador (Duta Baca) Muara Enim",
-    by: "Muara Enim Regency Library & Archives Office",
+    by: "Muara Enim Regency & Dinas Perpustakaan dan Kerasipan Kab. Muara Enim",
     cat: "Non-IT",
     tags: ["Literacy", "Ambassador", "Regional"],
     date: "2025",
@@ -687,7 +555,7 @@ const certs = [
   {
     id: "",
     t: "Finalist - Reading Ambassador (Duta Baca) Selection",
-    by: "Muara Enim Regency Library & Archives Office",
+    by: "Muara Enim Regency & Dinas Perpustakaan dan Kerasipan Kab. Muara Enim",
     cat: "Non-IT",
     tags: ["Literacy", "Ambassador"],
     date: "2025",
@@ -711,7 +579,7 @@ const certs = [
   {
     id: "",
     t: "Certificate of Achievement - Ethics Ambassador (Duta Etika)",
-    by: "Politeknik Negeri Sriwijaya",
+    by: "Duta Etika Indonesia",
     cat: "Non-IT",
     tags: ["Ambassador", "Leadership"],
     date: "Kuliah",
@@ -854,8 +722,8 @@ const certs = [
   },
   {
     id: "",
-    t: "National Participant - Universitas Negeri Makassar (UNM) Competition",
-    by: "Universitas Negeri Makassar",
+    t: "National Participant - Universitas Negeri Malang (UNM) Competition",
+    by: "Universitas Negeri Malang",
     cat: "Non-IT",
     tags: ["National", "Competition"],
     date: "Kuliah",
@@ -866,10 +734,10 @@ const certs = [
   },
   {
     id: "",
-    t: "Certificate of Participation - Student Activity & Achievement 2025",
-    by: "Politeknik Negeri Sriwijaya",
+    t: "Achievement - Outstanding Youth of Muara Enim Regency 2025",
+    by: "Kabupaten Muara Enim | Dispora Kabupaten Muara Enim",
     cat: "Non-IT",
-    tags: ["Campus Activity", "Achievement"],
+    tags: ["Achievement"],
     date: "2025",
     v: "",
     pdf: "assets/img/sertifikasi/Kuliah/WhatsApp Image 2025-08-07 at 22.13.02_ef51d83d.jpg",
